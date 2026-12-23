@@ -3,8 +3,8 @@
 # The release pipeline bumps `version` and `sha256` (the DMG's sha256 from the
 # stable manifest) on every release; the URL goes through get.detars.xyz.
 cask "detars" do
-  version "1.3.2"
-  sha256 "94b095e2a284a7593576cdab8457669dc4e47dec0454b8c0216e9bf84a82bf5f"
+  version "1.3.3"
+  sha256 "3ff615e3108bc7ce74b94bf2a296d2e64766450b917b6133bd12a94975fa4b01"
 
   url "https://get.detars.xyz/mac/#{version}"
   name "DeTars"
